@@ -14,7 +14,7 @@ Junta uma entrada à lista `P` em `index.html`:
 - `id`: nome usado no endereço
 - `k`: `a` para trabalho académico, `p` para projeto pessoal
 - `n`, `s`, `d`: nome, resumo e descrição
-- `o`: `1` se ainda está em desenvolvimento
+- `o`: estado, se ainda não está fechado (por exemplo, `Em desenvolvimento`)
 - `e`: ecrãs, cada um com imagem, título e descrição
 - `p`, `t`: detalhes técnicos e tecnologias
 
